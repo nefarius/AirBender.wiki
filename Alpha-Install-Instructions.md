@@ -7,7 +7,7 @@
 
 # Driver Installation
 * Plug in the dongle you'd like to use.
-  * **Important'** once you swap the driver, any device paired to this particular dongle will lose connection so if you rely on this dongle to connect your mouse, keyboard, headset and so on **do not use it!** use a dedicated one for your experiments. You have been warned.
+  * **Important'** once you swap the driver, any device paired to this particular dongle will lose connection so if you rely on this dongle to connect your mouse, keyboard, headset and so on **do not use it!** Use a dedicated one for your experiments. You have been warned.
 * Fire up Windows Device Manager:
 
 ![](https://lh3.googleusercontent.com/-C-MI-yl4PeI/WdDVo7QrJbI/AAAAAAAAAWM/Gr-L4Ha47Os3a0dYAqawIFZeCfYRou-xACHMYCw/s0/vmware_2017-10-01_13-44-12.png)
