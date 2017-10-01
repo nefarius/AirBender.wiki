@@ -5,7 +5,7 @@
   * As a rule of thumb if you own an up-to-date [Bluetooth 4.x USB dongle](https://www.amazon.com/s/ref=nb_sb_ss_i_2_11?url=search-alias%3Delectronics&field-keywords=bluetooth+4.0+usb+adapter&sprefix=bluetooth+4%2Celectronics%2C221) which isn't ordered from some dubios Chinese cheapo site you should be fine. Some criminally cheap devices claim to be up-to-date but in reality have some ancient crusty 2.x chip built in which may or may not survive my drivers. You have been warned.
 * **Important:** I don't have a pairing utility ready yet, your DualShock 3 **needs** to be paired to the dongle you wanna use. Currently this can only be achieved if you had the controller and dongle working with the ScpToolkit before.
 
-# Driver installation
+# Driver Installation
 * Plug in the dongle you'd like to use.
   * **Important'** once you swap the driver, any device paired to this particular dongle will lose connection so if you rely on this dongle to connect your mouse, keyboard, headset and so on **do not use it!** use a dedicated one for your experiments. You have been warned.
 * Fire up Windows Device Manager:
@@ -43,3 +43,10 @@
 * The driver information should've changed after the installation:
 
 ![](https://lh3.googleusercontent.com/-JFAZKIW2t_s/WdDmUqreSOI/AAAAAAAAAXI/tx96jYxLzXgbEEKQO_ixhPdUPFuIaku7ACHMYCw/s0/vmware_2017-10-01_14-57-54.png)
+
+# Emulation Driver Installation
+For the software to do something useful you need to [download](https://github.com/nefarius/ViGEm/releases) and [install](https://github.com/nefarius/ViGEm/tree/master/Sys/ViGEmBus#manual-installation) ViGEm. This will present the wireless DS3 as a wired DualShock 4 to the system.
+
+# Sokka Server
+Now launch the `SokkaServer.exe` which handles communication with the Bluetooth host driver. Once running press the PS button on your DS3 and let it connect. Done.
+
