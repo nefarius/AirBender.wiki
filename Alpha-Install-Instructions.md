@@ -50,3 +50,4 @@ For the software to do something useful you need to [download](https://github.co
 # Sokka Server
 Now launch the `SokkaServer.exe` which handles communication with the Bluetooth host driver. Once running press the PS button on your DS3 and let it connect. Done.
 
+![](https://lh3.googleusercontent.com/-kEeNdemmdOg/WdDqJoX1i6I/AAAAAAAAAXU/T4z7oOLcA10prDkBuWeJ-N68MZ2Ph9wiwCHMYCw/s0/vmware_2017-10-01_15-14-14.png)
